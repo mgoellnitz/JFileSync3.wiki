@@ -4,6 +4,6 @@ I derived JFileSync3 because I had substantial trouble in finding a solution to 
 
 Das Ableiten von JFileSync3 vom Original geschah während ich versuchte mit vorhandenen Synchronisations-Diensten und Verschlüsselungswerkzeugen, meine täglichen Anforderungen abzudecken. Neben dem Code sind daher die Notizen zu dieser Auswahl wohl für den ein oder anderen in ähnlicher Lage interessant.
 
-Review Synchronisations-Dienstes
+Review Synchronisations-Dienstes [Synchronisations Dienste](https://github.com/mgoellnitz/JFileSync3/wiki/Synchronisations-Dienste)
 
-Verschlüsselte Cloud
+Verschlüsselte Cloud [Etwas wolkige Sicherheit](https://github.com/mgoellnitz/JFileSync3/wiki/Etwas-wolkige-Sicherheit)
