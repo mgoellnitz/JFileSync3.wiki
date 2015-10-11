@@ -77,8 +77,10 @@ while your sharing partner gets your changes immediately via online syncing.
 
 ## Besides JFileSync3
 
-[VeraCrypt](https://veracrypt.codeplex.com/)
-[JFileSync](http://jfilesync.sourceforge.net/)
+- [VeraCrypt](https://veracrypt.codeplex.com/)
+- [JFileSync](http://jfilesync.sourceforge.net/)
+- [TeamDrive](https://www.teamdrive.com/)
+- [iDrive sync](http://www.idrivesync.com/)
 
 # Why?
 
