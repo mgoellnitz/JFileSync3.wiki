@@ -1,22 +1,53 @@
-Früher mal hatte ich Backupsysteme und im lokalen Netz genutzte Speicherbeiche ("Shares"). Aber so ein Setup will gepflegt sein und mit den immer größeren Speichermengen muß man hier eigentlich ständig nachrüsten und neue Techniken nutzen. Das habe ich "natürlich" nicht getan. Und so stand ich eine Weile ohne Sicherung auf aktuellem Stand da - bis ich das erste Synchronisations-Tool fand und so schnell mal eben etwas in's Netz legen konnte und von anderen Orten auf einen aktuelle, gesicherten Stand zugreifen konnte. 
+# Synchronisationsdienste
 
-Klar, daß man diesen Komfort dann als Basis für Backup, Verteilung auf alle genutzten Rechner und gemeinsame Nutzung mit anderen Leuten (Kollegen, Familienmitglieder) ausdehnen will.
+Früher mal hatte ich Backupsysteme und im lokalen Netz genutzte Speicherbeiche ("Shares").
+Aber so ein Setup will gepflegt sein und mit den immer größeren Speichermengen muß man hier
+eigentlich ständig nachrüsten und neue Techniken nutzen. Das habe ich "natürlich" nicht getan.
+Und so stand ich eine Weile ohne Sicherung auf aktuellem Stand da - bis ich das erste
+Synchronisations-Tool fand und so schnell mal eben etwas in's Netz legen konnte und von
+anderen Orten auf einen aktuelle, gesicherten Stand zugreifen konnte.
 
-Eine harte Bedingung war - es ist immerhin Privatgebraucht: Es darf nichts kosten. Außerdem muß man sich immerwieder neu Gedanken machen, welche Daten man welchem Anbieter anvertrauen mag. Das führt dann auch ab und zu dazu, daß man seinen Hauptanbieter wechselt. - Und das wiederum ist ein weiterer Grund dafür, daß man sich leider noch nicht an einen Anbieter per Vertrag binden mag.
+Klar, daß man diesen Komfort dann als Basis für Backup, Verteilung auf alle genutzten Rechner
+und gemeinsame Nutzung mit anderen Leuten (Kollegen, Familienmitglieder) ausdehnen will.
 
-Apropos vertrauen mag: Kein Anbieter, bei dem die Verschlüsselung der Daten nicht für mich sichtbar auf meinem Rechner erfolgt, kann bei mir in Sachen Vertraulichkeit einen Blumentopf gewinnen. Wenn man die Daten dann noch im Browser abrufen kann, ist das bequem, sehr hilfreich, aber für vertrauliches ungeeignet. In diesem Sinne ist meine Einstufung dazu zu lesen. Lösungen zum Thema Vertraulichkeit in der Cloud schreibe und kommentiere ich an andere Stelle.
+Eine harte Bedingung war - es ist immerhin Privatgebraucht: Es darf nichts kosten. Außerdem muß
+man sich immerwieder neu Gedanken machen, welche Daten man welchem Anbieter anvertrauen mag. Das
+führt dann auch ab und zu dazu, daß man seinen Hauptanbieter wechselt. - Und das wiederum ist
+ein weiterer Grund dafür, daß man sich leider noch nicht an einen Anbieter per Vertrag binden mag.
 
-Mein Vertrauen zu der Vollautomatik, die solche Systeme bieten wollen, ist durchaus ebenfalls eingeschränkt. So ist es mir in der Folge wichtig, daß ich den Systemzustand der Software, wie sie ihn sieht, gut abschätzen kann. Mein Horrorerlebnis war das mittlerweile eingestellte Zumodrive (http://en.wikipedia.org/wiki/ZumoDrive), bei dem ich Wochenlang nicht bemerkt hatte, daß Daten gar nicht mehr übertragen wurden. Mit Syncplicity habe ich Sicherungsverluste gehabt (keine Datenverluste!) - diese aber bemerken können. Bei Sugarsync habe ich gerade kürzlich erst gelernt, daß es Dateien mit einem bestimmte Namensanfang nicht sichert und bei einigen anderen Systemen mußte ich einfach hinnehmen, daß ich nicht verstand, wann sie was einmal nicht aktualisieren wollten. 
+Apropos vertrauen mag: Kein Anbieter, bei dem die Verschlüsselung der Daten nicht für mich
+sichtbar auf meinem Rechner erfolgt, kann bei mir in Sachen Vertraulichkeit einen Blumentopf
+gewinnen. Wenn man die Daten dann noch im Browser abrufen kann, ist das bequem, sehr hilfreich,
+aber für vertrauliches ungeeignet. In diesem Sinne ist meine Einstufung dazu zu lesen. Lösungen
+zum Thema Vertraulichkeit in der Cloud schreibe und kommentiere ich an andere Stelle.
 
-Eine andere Sache, die ich bemerken mußte: Es ist eine ausgesprochen schlechte Idee, zuviele Synchronisations-Tools gleichzeitig laufen zu lassen. Sie brauchen dann doch erhebliche Systemressourcen (wenn man wirklich viele Dateien und ins besondere Verzeichnisse hat) und stehen sich anscheinend beim Prüfen der Platten auf Änderungen ein wenig im Weg herum.
+Mein Vertrauen zu der Vollautomatik, die solche Systeme bieten wollen, ist durchaus ebenfalls
+eingeschränkt. So ist es mir in der Folge wichtig, daß ich den Systemzustand der Software, wie
+sie ihn sieht, gut abschätzen kann. Mein Horrorerlebnis war das mittlerweile eingestellte
+Zumodrive (http://en.wikipedia.org/wiki/ZumoDrive), bei dem ich Wochenlang nicht bemerkt hatte,
+daß Daten gar nicht mehr übertragen wurden. Mit Syncplicity habe ich Sicherungsverluste gehabt
+(keine Datenverluste!) - diese aber bemerken können. Bei Sugarsync habe ich gerade kürzlich
+erst gelernt, daß es Dateien mit einem bestimmte Namensanfang nicht sichert und bei einigen
+anderen Systemen mußte ich einfach hinnehmen, daß ich nicht verstand, wann sie was einmal nicht
+aktualisieren wollten.
 
-Und nach fünf Jahren wollte ich mal meine Erfahrungen hier ein wenig zusammenstellen, da es einiges gibt, was mich betrifft, was Tests und Herstellerseiten nicht erklären.
+Eine andere Sache, die ich bemerken mußte: Es ist eine ausgesprochen schlechte Idee, zuviele
+Synchronisations-Tools gleichzeitig laufen zu lassen. Sie brauchen dann doch erhebliche
+Systemressourcen (wenn man wirklich viele Dateien und ins besondere Verzeichnisse hat) und
+stehen sich anscheinend beim Prüfen der Platten auf Änderungen ein wenig im Weg herum.
 
-Für den schnelle Überblick habe ich an einigen Stellen noch Tabellarische Zusammenfassungen angefügt. Die sind hier aber nur als Grobeinstieg gedacht, ob man das System oder den Text dazu überhaupt ansehen muß.
+Und nach fünf Jahren wollte ich mal meine Erfahrungen hier ein wenig zusammenstellen, da es
+einiges gibt, was mich betrifft, was Tests und Herstellerseiten nicht erklären.
+
+Für den schnelle Überblick habe ich an einigen Stellen noch Tabellarische Zusammenfassungen
+angefügt. Die sind hier aber nur als Grobeinstieg gedacht, ob man das System oder den Text dazu
+überhaupt ansehen muß.
 
 Was mache ich?
 
-- Die RIPs der CD Sammlungen werden über die gesamte Familie - jeder mit seinem eigenen Bereich - gemeinsam genutzt.
+- Die RIPs der CD Sammlungen werden über die gesamte Familie - jeder mit seinem eigenen
+Bereich - gemeinsam genutzt.
+
 - Sicherung bzw. gemeinsame Nutzung verschlüsselter Daten mit daher seltsamen Name.
 - Gemeinsame Nutzung von anderen Daten inkl. Management dieses Setups remote durch mich.
 - Datensicherung der Familienmitglieder inkl. Management der Sicherung remote durch mich.
@@ -27,7 +58,7 @@ https://www.syncplicity.com/
 
 Kostenloser Speicher: 2GB bis 5GB
 
-Kosten je GB für Zusätzlichen Speicher: 
+Kosten je GB für Zusätzlichen Speicher:
 
 Geschwindigkeit: +
 
@@ -41,7 +72,7 @@ Als mein erstes Synchronisations-Tools an seine (kostenlose) Speichergrenze stie
 
 Syncplicity hat auch kürzlich den etwas sperrigen Flash-Filebrowser abgelöst und holt damit im Management des Accounts im Browser, wenn man gerade mal nicht am Client sitzen kann, gewaltig auf.
 
-In der Windows Software ist die Statusanzeige über die Synchronisation und eventuelle Probleme die beste und vollständigste von allen Systemen, die ich in Nutzung hatte. 
+In der Windows Software ist die Statusanzeige über die Synchronisation und eventuelle Probleme die beste und vollständigste von allen Systemen, die ich in Nutzung hatte.
 
 Gesharte Inhate werden immer demjenigen angerechnet, der das Verzeichnis bereitgestellt hat. Im Guten wie im Schlechten kann man so die Quota von anderen Leuten nutzen. - Mal gewollte mal nicht.
 
@@ -57,7 +88,7 @@ https://www.sugarsync.com/referral?rf=r0g8kxh0of2q&utm_source=website&utm_medium
 
 Kostenloser Speicher: 5GB bis ?GB
 
-Kosten je GB für Zusätzlichen Speicher: 
+Kosten je GB für Zusätzlichen Speicher:
 
 Geschwindigkeit: o
 
@@ -81,7 +112,7 @@ Dropbox
 
 Kostenloser Speicher: 2GB bis ?GB
 
-Kosten je GB für Zusätzlichen Speicher: 
+Kosten je GB für Zusätzlichen Speicher:
 
 Geschwindigkeit: ++
 
@@ -101,7 +132,7 @@ Wuala
 
 Kostenloser Speicher: 5GB
 
-Kosten je GB für Zusätzlichen Speicher: 
+Kosten je GB für Zusätzlichen Speicher:
 
 Geschwindigkeit: --
 
@@ -117,7 +148,7 @@ Google Drive
 
 Kostenloser Speicher: 5GB
 
-Kosten je GB für Zusätzlichen Speicher: 
+Kosten je GB für Zusätzlichen Speicher:
 
 Geschwindigkeit: +
 
@@ -135,7 +166,7 @@ http://www.megacloud.com/referrals/2/ec8bf1cc95c781448c8261c71eda860a?1359015165
 
 Kostenloser Speicher: 8+8GB bis ?+8GB
 
-Kosten je GB für Zusätzlichen Speicher: 
+Kosten je GB für Zusätzlichen Speicher:
 
 Geschwindigkeit: o
 
@@ -153,7 +184,7 @@ Memopal
 
 Kostenloser Speicher: 3GB
 
-Kosten je GB für Zusätzlichen Speicher: 
+Kosten je GB für Zusätzlichen Speicher:
 
 Geschwindigkeit: --
 
@@ -177,7 +208,7 @@ Mediencenter
 
 Kostenloser Speicher: 25GB
 
-Kosten je GB für Zusätzlichen Speicher: 
+Kosten je GB für Zusätzlichen Speicher:
 
 Geschwindigkeit: -
 
@@ -193,7 +224,7 @@ Ubuntu One
 
 Kostenloser Speicher: 5GB
 
-Kosten je GB für Zusätzlichen Speicher: 
+Kosten je GB für Zusätzlichen Speicher:
 
 Vertraulichkeit: -
 
