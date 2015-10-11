@@ -1,4 +1,5 @@
-![JFileSync3](JFileSync3.png)
+![](JFileSync3.png)
+![JFileSync3](https://raw.githubusercontent.com/mgoellnitz/JFileSync3/master/ubuntu/JFileSync3.png)
 
 [![Latest Release](https://img.shields.io/github/release/mgoellnitz/JFileSync3.svg)](https://github.com/mgoellnitz/JFileSync3/releases/latest)
 
@@ -77,6 +78,7 @@ while your sharing partner gets your changes immediately via online syncing.
 
 ## Besides JFileSync3
 
+- [Boxcryptor classic (v1.x)](https://www.boxcryptor.com/de/classic)
 - [VeraCrypt](https://veracrypt.codeplex.com/)
 - [JFileSync](http://jfilesync.sourceforge.net/)
 - [TeamDrive](https://www.teamdrive.com/)
