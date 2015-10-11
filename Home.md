@@ -1,13 +1,12 @@
-![](JFileSync3.png)
 ![JFileSync3](https://raw.githubusercontent.com/mgoellnitz/JFileSync3/master/ubuntu/JFileSync3.png)
-
-[![Latest Release](https://img.shields.io/github/release/mgoellnitz/JFileSync3.svg)](https://github.com/mgoellnitz/JFileSync3/releases/latest)
 
 # JFileSync3
 
 [S]ecure It - Save [R]esources - [H]ave it with you
 
 File Syncing, Encryption, Compression for the cloud.
+
+[![Latest Release](https://img.shields.io/github/release/mgoellnitz/JFileSync3.svg)](https://github.com/mgoellnitz/JFileSync3/releases/latest)
 
 JFileSync3 wants to be a part in your puzzle to keep your confidential data secret while providing means to access
 it in the cloud, do regular backups, stay in sync with several - also mobile - devices, and be able to share parts of
