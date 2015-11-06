@@ -6,7 +6,16 @@ the Scenarios supported by JFileSync3.
 
 ## Bitcasa
 
-Bitcasa
+Bitcasa is a very nice service for Windows users, for linux they only offer a mounting option, which is not really
+what I would like to use.
+
+I ran into some problems with certain encrypted and thus very strange names and was not able to store my project
+folders this wa encrypted.
+
+This product is one of the syncing options that think, it is not necessary to sync the files to mobile devices but only
+to desktop devices. So mobile users might want to avoid this to protect their mobile plan, really need to have the
+data in sync mobile, or are real remote users where there is not a network available in every situation (True for
+countries on planet earth. Didn't test this elsewhere.)
 
 ## Box.Net
 
@@ -34,6 +43,9 @@ data in sync mobile, or are real remote users where there is not a network avail
 countries on planet earth. Didn't test this elsewhere.)
 
 ## DriveOnWeb
+
+Drive on Web was just a small test scenario for me due to the very limited free space. But it offers WebDAV access
+and thus is very interoperable with clients other than the one provided by DriveOnWeb themselves.
 
 ## Dropbox
 
@@ -187,9 +199,9 @@ countries on planet earth. Didn't test this elsewhere.)
 
 | Service      |Linux Support |Decent Status Info|Mobile Sync|WebDAV|JFileSync3 Consideration|
 |:-------------|--------------|------------------|-----------|------|-----------------------:|
-| Bitcasa      | Mounting     |         -        |     -     |  -   ||
+| Bitcasa      | Mounting     |         -        |     -     |  -   | Problems with encrypted names |
 | Box.Net      |       -      |                  |     -     |      ||
-| Copy.com     | Full         |         +        |     -     |      ||
+| Copy.com     | Full         |         +        |     -     |      | Problems with encrypted names |
 | DriveOnWeb   |       -      |                  |     -     |  +   ||
 | Dropbox      | Full         |         +        |     -     |  -   ||
 | Google Drive |       -      |                  |     -     |  -   ||
