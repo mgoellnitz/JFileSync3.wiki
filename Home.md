@@ -75,6 +75,12 @@ you can decide to use online syncing for these directories on one machine at use
 on other machines. Of course this can also be used for sharing, where you sync files wirh JFileSync3 via WebDAV
 while your sharing partner gets your changes immediately via online syncing.
 
+## List of Storage Services
+
+During the course of setting up and maintaining a reasonable backup, security, and mobile access scenario for me
+and some other people, I came across numerous storage services and now collected some [notes on them](SyncingServices.md).
+You might find them helpful.
+
 ## Besides JFileSync3
 
 - [Boxcryptor classic (v1.x)](https://www.boxcryptor.com/de/classic)
