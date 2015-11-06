@@ -10,8 +10,8 @@ anderen Orten auf einen aktuelle, gesicherten Stand zugreifen konnte.
 Klar, daß man diesen Komfort dann als Basis für Backup, Verteilung auf alle genutzten Rechner
 und gemeinsame Nutzung mit anderen Leuten (Kollegen, Familienmitglieder) ausdehnen will.
 
-Eine harte Bedingung war - es ist immerhin Privatgebraucht: Es darf nichts kosten. Außerdem muß
-man sich immerwieder neu Gedanken machen, welche Daten man welchem Anbieter anvertrauen mag. Das
+Eine harte Bedingung war - es ist immerhin Privatgebrauch: Es darf nichts kosten. Außerdem muß
+man sich immer wieder neu Gedanken machen, welche Daten man welchem Anbieter anvertrauen mag. Das
 führt dann auch ab und zu dazu, daß man seinen Hauptanbieter wechselt. - Und das wiederum ist
 ein weiterer Grund dafür, daß man sich leider noch nicht an einen Anbieter per Vertrag binden mag.
 
