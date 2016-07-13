@@ -4,7 +4,7 @@ Here comes a list of syncing services I personally used with some notes on them.
 the Scenarios supported by JFileSync3.
 
 
-## Bitcasa
+## Bitcasa (discontinued)
 
 Bitcasa is a very nice service for Windows users, for linux they only offer a mounting option, which is not really
 what I would like to use.
@@ -29,7 +29,7 @@ to desktop devices. So mobile users might want to avoid this to protect their mo
 data in sync mobile, or are real remote users where there is not a network available in every situation (True for
 countries on planet earth. Didn't test this elsewhere.)
 
-## Copy.com
+## Copy.com (discontinued)
 
 Just like dropbox, Copy.com supports just one target folder to synchronize. On the other hand Copy.com supports Linux
 at the same level as the windows clients, so I was able to work around this with symbolic links.
