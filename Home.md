@@ -78,7 +78,7 @@ while your sharing partner gets your changes immediately via online syncing.
 ## List of Storage Services
 
 During the course of setting up and maintaining a reasonable backup, security, and mobile access scenario for me
-and some other people, I came across numerous storage services and now collected some [notes on them](SyncingServices.md).
+and some other people, I came across numerous storage services and now collected some [notes on them](SyncingServices.
 You might find them helpful.
 
 ## Besides JFileSync3
@@ -91,4 +91,4 @@ You might find them helpful.
 
 # Why?
 
-The history of my cloud based backup, encryption, and sharing setup (german) [Etwas wolkige Sicherheit](Etwas-wolkige-Sicherheit.md)
+The history of my cloud based backup, encryption, and sharing setup (german) [Etwas wolkige Sicherheit](Etwas-wolkige-Sicherheit)
