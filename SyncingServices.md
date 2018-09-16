@@ -3,19 +3,9 @@
 Here comes a list of syncing services I personally used with some notes on them. Not all of them where really used in
 the Scenarios supported by JFileSync3.
 
+## 4Shared
 
-## Bitcasa (discontinued)
-
-Bitcasa is a very nice service for Windows users, for linux they only offer a mounting option, which is not really
-what I would like to use.
-
-I ran into some problems with certain encrypted and thus very strange names and was not able to store my project
-folders this wa encrypted.
-
-This product is one of the syncing options that think, it is not necessary to sync the files to mobile devices but only
-to desktop devices. So mobile users might want to avoid this to protect their mobile plan, really need to have the
-data in sync mobile, or are real remote users where there is not a network available in every situation (True for
-countries on planet earth. Didn't test this elsewhere.)
+Usable as a backend for WebDAV.
 
 ## Box.Net
 
@@ -23,19 +13,6 @@ Box.Net is not really a file storage service but an integration point for many o
 of them and am now using their WebDAV backend for storage purposes with JFileSync3.
 
 Well. It's SLOW. It's really SLOW. but it works reliably.
-
-This product is one of the syncing options that think, it is not necessary to sync the files to mobile devices but only
-to desktop devices. So mobile users might want to avoid this to protect their mobile plan, really need to have the
-data in sync mobile, or are real remote users where there is not a network available in every situation (True for
-countries on planet earth. Didn't test this elsewhere.)
-
-## Copy.com (discontinued)
-
-Just like dropbox, Copy.com supports just one target folder to synchronize. On the other hand Copy.com supports Linux
-at the same level as the windows clients, so I was able to work around this with symbolic links.
-
-Copy.com seems to be able to cope with the resulting long and strange file names produced by JFileSync3 in most
-situations.
 
 This product is one of the syncing options that think, it is not necessary to sync the files to mobile devices but only
 to desktop devices. So mobile users might want to avoid this to protect their mobile plan, really need to have the
@@ -195,14 +172,42 @@ to desktop devices. So mobile users might want to avoid this to protect their mo
 data in sync mobile, or are real remote users where there is not a network available in every situation (True for
 countries on planet earth. Didn't test this elsewhere.)
 
+## Discontinued
+
+### Bitcasa
+
+Bitcasa is a very nice service for Windows users, for linux they only offer a mounting option, which is not really
+what I would like to use.
+
+I ran into some problems with certain encrypted and thus very strange names and was not able to store my project
+folders this wa encrypted.
+
+This product is one of the syncing options that think, it is not necessary to sync the files to mobile devices but only
+to desktop devices. So mobile users might want to avoid this to protect their mobile plan, really need to have the
+data in sync mobile, or are real remote users where there is not a network available in every situation (True for
+countries on planet earth. Didn't test this elsewhere.)
+
+### Copy.com
+
+Just like dropbox, Copy.com supports just one target folder to synchronize. On the other hand Copy.com supports Linux
+at the same level as the windows clients, so I was able to work around this with symbolic links.
+
+Copy.com seems to be able to cope with the resulting long and strange file names produced by JFileSync3 in most
+situations.
+
+This product is one of the syncing options that think, it is not necessary to sync the files to mobile devices but only
+to desktop devices. So mobile users might want to avoid this to protect their mobile plan, really need to have the
+data in sync mobile, or are real remote users where there is not a network available in every situation (True for
+countries on planet earth. Didn't test this elsewhere.)
+
 ## Overview
 
 | Service      |Linux Support |Decent Status Info|Mobile Sync|WebDAV|JFileSync3 Consideration|
 |:-------------|--------------|------------------|-----------|------|-----------------------:|
-| Bitcasa      | Mounting     |         -        |     -     |  -   | Problems with encrypted names |
-| Box.Net      |       -      |                  |     -     |      ||
-| Copy.com     | Full         |         +        |     -     |      | Problems with encrypted names |
-| DriveOnWeb   |       -      |                  |     -     |  +   ||
+| 4Shared      |       -      |         -        |     -     | (+)  ||
+| PowerFolder  |       -      |         -        |     -     | (+)  ||
+| Box.Net      |       -      |                  |     -     |  +   ||
+| DriveOnWeb   |       -      |                  |     -     | (+)  ||
 | Dropbox      | Full         |         +        |     -     |  -   ||
 | Google Drive |       -      |                  |     -     |  -   ||
 | HiDrive      |       +      |                  |     -     |  +   ||
@@ -212,4 +217,4 @@ countries on planet earth. Didn't test this elsewhere.)
 | SugarSync    |       -      |         +        |     +     |  -   ||
 | Syncplicity  |       -      |         +        |     +     |  -   ||
 | TeamDrive    | Full         |                  |           |  +   ||
-| Yandex Disk  | Command Line |         -        |     -     |  +   ||
+| Yandex Disk  | Command Line |         -        |     -     | (+)  ||
